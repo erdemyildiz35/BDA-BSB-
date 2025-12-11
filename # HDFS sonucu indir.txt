@@ -1,0 +1,5 @@
+# HDFS sonucu indir
+hdfs dfs -getmerge /user/erdem/outputs/route_count /tmp/route_count.txt
+
+# ters sırala (en sık ilk)
+sort -t$'\t' -k2 -nr /tmp/route_count.txt | head -n 20
